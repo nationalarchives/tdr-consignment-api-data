@@ -86,7 +86,7 @@ lazy val root = (project in file("."))
     )
   ).enablePlugins(CodegenPlugin)
 
-val flywayVersion = "13.10.3"
+val flywayVersion = "13.13.0"
 
 lazy val lambda = (project in file("lambda"))
     .settings(
@@ -94,8 +94,8 @@ lazy val lambda = (project in file("lambda"))
       libraryDependencies ++= Seq(
         "org.flywaydb" % "flyway-core" % flywayVersion,
         "org.flywaydb" % "flyway-database-postgresql" % flywayVersion,
-        "software.amazon.awssdk" % "rds" % "2.56.0",
-        "org.postgresql" % "postgresql" % "42.7.14",
+        "software.amazon.awssdk" % "rds" % "2.59.16",
+        "org.postgresql" % "postgresql" % "42.7.15",
         "com.github.pureconfig" %% "pureconfig" % "0.17.11"
       ),
       (assembly / assemblyMergeStrategy) := {
