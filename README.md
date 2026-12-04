@@ -76,6 +76,15 @@ manually on other environments with the `TDR Deploy Data Migration Lambda` GitHu
 * Use slick codegen to generate slick files based on the database schema.
 * Deploy this code to the S3 release bucket.
 
+### One-off scripts
+
+Data changes that are too slow to run within the migrations lambda's timeout live in [scripts](scripts) and are run
+manually against each environment:
+
+* [backfill_consignment_totals.sql](scripts/backfill_consignment_totals.sql): populates `Consignment` `TotalFiles` and
+  `TotalFileSize` for consignments exported before the API stored them. Run off-peak after migration V2190 and the
+  consignment API change have been deployed.
+
 ## Code generation
 
 The project uses slick-codegen to generate [Slick] classes based on the database structure.
