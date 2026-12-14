@@ -5,7 +5,7 @@ libraryDependencies ++= Seq(
   "javax.xml.bind" % "jaxb-api" % "2.3.1",
   "org.postgresql" % "postgresql" % "42.7.15",
   "com.sun.activation" % "javax.activation" % "1.2.0",
-  "org.flywaydb" % "flyway-database-postgresql" % "13.13.0"
+  "org.flywaydb" % "flyway-database-postgresql" % "13.14.0"
 )
 addSbtPlugin("com.github.tototoshi" % "sbt-slick-codegen" % "2.2.0")
 addSbtPlugin("com.github.sbt" % "sbt-release" % "1.6.0")
